@@ -1,0 +1,2 @@
+# vendetta-plugins
+Nsp
